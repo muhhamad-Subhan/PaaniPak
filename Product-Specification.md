@@ -50,9 +50,6 @@ The main workflows must work on desktop and mobile layouts.
 ### FR-10: Multilingual interface (target enhancement)
 Provide English first. Add Urdu and Roman Urdu translations if the core workflow is stable. Urdu layout must support right-to-left direction; Roman Urdu remains left-to-right.
 
-### FR-11: AI assistance (optional enhancement)
-After a report is saved, a server-side AI function may suggest a category and generate a short neutral summary. The user must still be able to use the app if AI is disabled.
-
 ## 3. Report lifecycle
 
 MVP statuses:
@@ -71,7 +68,6 @@ For the first MVP, public users cannot change status. If there is no moderation 
 - The location must be approximate and within the configured coarse Karachi bounds.
 - A confirmation is a community signal, not an independent fact check.
 - The app must not expose reporter identity.
-- The report's original description must never be overwritten by AI output.
 
 ## 5. Non-functional requirements
 
@@ -80,7 +76,7 @@ For the first MVP, public users cannot change status. If there is no moderation 
 - Recoverable network errors.
 - No secret keys in frontend.
 - RLS enabled for exposed tables.
-- Core workflows function without AI.
+- Core workflows do not depend on third-party AI services.
 - No misleading claims about real-time government response.
 
 ## 6. MVP priorities
@@ -89,7 +85,7 @@ For the first MVP, public users cannot change status. If there is no moderation 
 
 **P1 — should have:** category/status filters, dashboard counts, responsive polish, deployment.
 
-**P2 — nice to have:** Gemini summaries, Urdu/Roman Urdu, charts, advanced search.
+**P2 — nice to have:** Urdu/Roman Urdu, charts, advanced search.
 
 ## 7. Explicitly excluded
 

@@ -20,7 +20,6 @@
 | Map tiles | OpenStreetMap-compatible tile provider; follow its usage policy |
 | Charts | Recharts (optional) |
 | Icons | Lucide React |
-| AI enhancement | Google Gemini API through a server-side function only |
 | Hosting | Vercel or another static frontend host |
 | Version control | Git + GitHub |
 
@@ -33,13 +32,11 @@
 - A report's location must be approximate and user-selected.
 - Users must not be able to change the reporter identity submitted by the client.
 - A user may confirm a given report only once per anonymous account.
-- AI functionality must not prevent report submission if the AI service is unavailable.
 
 ## 3. Security requirements
 
 - Enable Row Level Security (RLS) on all exposed tables.
 - Use the Supabase publishable/anon key in the browser. Never use the service-role key in frontend code.
-- Never place the Gemini API key in a `VITE_` environment variable or client-side bundle.
 - Validate all required fields in the frontend and enforce constraints in the database.
 - Derive `reporter_id` and confirmation `user_id` from the authenticated session, not from user-controlled form fields.
 - Do not collect phone numbers, CNICs, passwords, or exact residential addresses.
@@ -55,12 +52,6 @@ VITE_SUPABASE_URL=your_supabase_project_url
 VITE_SUPABASE_ANON_KEY=your_supabase_publishable_or_anon_key
 ```
 
-Server-side function secret (set in the hosting/Supabase function environment, not in frontend `.env`):
-
-```env
-GEMINI_API_KEY=your_gemini_api_key
-```
-
 Use the exact key name expected by the chosen server-side function runtime. Do not commit real secrets to Git.
 
 ## 5. Performance and reliability
@@ -71,7 +62,6 @@ Use the exact key name expected by the chosen server-side function runtime. Do n
 - Show an empty state when there are no reports.
 - Show a recoverable error state when the backend is unavailable.
 - Prevent duplicate form submissions while a request is in progress.
-- The app must remain usable if the AI integration is disabled.
 
 ## 6. Accessibility and usability
 
@@ -94,15 +84,7 @@ Target current versions of Chrome, Edge, and Firefox. Test at a narrow mobile vi
 - Display an approximate pin; do not display or request a user's live location by default.
 - Map tiles require an internet connection. If tiles fail, the report list must still work.
 
-## 9. AI constraints
-
-- AI is a post-submission enhancement.
-- AI may suggest a category and produce a short neutral summary.
-- AI must not invent a cause, repair status, authority response, or safety assessment.
-- The original user description remains the source report.
-- If AI fails or returns invalid output, save and display the report normally with an “AI analysis unavailable” state.
-
-## 10. Delivery requirements
+## 9. Delivery requirements
 
 - Project runs locally using documented commands.
 - `.env.example` is committed with placeholder values only.

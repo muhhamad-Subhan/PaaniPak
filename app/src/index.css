@@ -1,0 +1,5 @@
+@import 'leaflet/dist/leaflet.css';
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+html,body{background:#071821;color:#edf6f4}
+:root{font-family:'DM Sans',system-ui,sans-serif;color:#edf6f4;background:#071821;font-synthesis:none;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;color-scheme:dark;--page:#071821;--panel:#0d171d;--raised:#132329;--line:#263938;--text:#edf6f4;--muted:#a1b2b4;--quiet:#71878b;--cyan:#75dacc;--blue:#79c9d6;--amber:#efc26a;--green:#67d4b6;--red:#f28c87}
+*{box-sizing:border-box}body{margin:0;min-width:320px;min-height:100vh;background:var(--page)}button,input,select,textarea{font:inherit}button,select{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.62}a{color:inherit}::selection{background:rgba(34,211,238,.25)}:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}

@@ -17,7 +17,7 @@ The documents are written as a client brief and a build specification. Treat the
 9. `Architecture.md` — proposed system boundaries and data flow.
 10. `Database-Schema.sql` — initial Supabase schema and row-level security policies.
 11. `API-Contracts.md` — frontend/backend service contracts.
-12. `UI-Requirements.md` and `AI-Requirements.md` — interface and optional Gemini behaviour.
+12. `UI-Requirements.md` — interface requirements.
 13. `Testing-Plan.md`, `12-Hour-Execution-Plan.md`, and `Decisions-and-Assumptions.md` — verification, delivery guidance, and recorded assumptions.
 
 ## Product in one sentence
@@ -34,8 +34,7 @@ Build a credible reporting and visibility tool. Do **not** claim that PaaniPak d
 - Use realistic sample data only when clearly labelled **DEMO DATA**.
 - Do not expose private keys in browser code.
 - Do not collect personal phone numbers, CNICs, or exact home addresses.
-- AI output is advisory, not a verified fact.
-- If time gets tight, cut optional analytics and AI polish before cutting core report submission, map visibility, or testing.
+- If time gets tight, cut optional analytics before cutting core report submission, map visibility, or testing.
 
 ## Definition of MVP done
 

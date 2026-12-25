@@ -100,7 +100,6 @@ In priority order:
 3. Community confirmation flow.
 4. Good mobile usability and clear visual hierarchy.
 5. Basic dashboard summaries and filters.
-6. AI-assisted categorization/summary as an enhancement, not a dependency.
 7. Additional languages and visual polish.
 
 ## 11. Product tone and visual direction

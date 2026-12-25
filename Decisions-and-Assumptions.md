@@ -15,7 +15,6 @@ This file separates confirmed product direction from implementation assumptions.
   - `water_accessibility`
   - `other`
 - MVP includes report submission, public feed, map, details, and community confirmation.
-- AI is optional and must not block the core workflow.
 
 ## Working assumptions
 
@@ -34,7 +33,6 @@ Resolve these deliberately before implementation if they affect the architecture
 1. **Map location input:** click-to-place marker is preferred; geolocation must not be requested by default.
 2. **Report status:** keep `open` for all user-submitted reports unless a trusted moderation process is added.
 3. **Confirmation wording:** use “This issue also affects my area,” not “Verified.”
-4. **AI category:** show as a suggestion only; never silently replace the user's category.
 5. **Language scope:** English is P0; Urdu and Roman Urdu are P2.
 6. **Map tile provider:** choose a provider and follow its attribution and usage rules.
 
@@ -46,4 +44,4 @@ When changing a P0 requirement:
 - Update database constraints or API contracts if affected.
 - Re-test the affected user journey.
 
-Do not quietly change category names in only one layer. The UI, database constraints, validation, and AI allowlist must stay aligned.
+Do not quietly change category names in only one layer. The UI, database constraints, validation, and fixed category list must stay aligned.

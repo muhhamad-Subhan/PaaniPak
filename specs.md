@@ -12,7 +12,6 @@ Feature requirements are maintained separately so each area can be reviewed and 
 - [Report details](features/report-details/specs.md) — complete view for an individual report.
 - [Community confirmations](features/community-confirmations/specs.md) — one confirmation per user and report.
 - [Multilingual interface](features/multilingual-interface/specs.md) — English, Urdu, and Roman Urdu.
-- [AI assistance](features/ai-assistance/specs.md) — optional summaries and category suggestions.
 - [Responsive accessibility](features/responsive-accessibility/specs.md) — mobile, keyboard, and failure-state usability.
 
 The detailed documents in the project root remain supporting references. `Client-Brief.md`, `Product-Specification.md`, `User-Stories-and-Acceptance-Criteria.md`, and `Tech-Requirements.md` establish overall product intent and constraints.

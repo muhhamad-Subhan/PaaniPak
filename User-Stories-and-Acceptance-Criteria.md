@@ -78,20 +78,7 @@ Acceptance criteria:
 - Form controls have visible labels and usable touch targets.
 - No essential action is hidden behind hover-only interaction.
 
-## US-07 — Use AI-assisted report summaries (optional)
-
-**As a** resident,  
-**I want** a short neutral summary of a report,  
-**so that** I can scan reports more quickly.
-
-Acceptance criteria:
-- AI runs only after the report has been saved.
-- AI output is generated server-side.
-- AI output does not replace the original description.
-- Invalid or unavailable AI output does not block the report workflow.
-- The UI clearly identifies AI-generated content as an automated summary.
-
-## US-08 — Change interface language (optional)
+## US-07 — Change interface language (optional)
 
 **As a** resident,  
 **I want** to switch between English, Urdu, and Roman Urdu,  

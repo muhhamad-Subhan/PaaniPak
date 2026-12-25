@@ -71,7 +71,7 @@ Clicking a card opens details.
 
 ## 7. Report detail
 
-Show full description, category, area, approximate location, date, status, severity, AI summary if present, and confirmation count.
+Show full description, category, area, approximate location, date, status, severity, and confirmation count.
 
 Confirmation action label:
 “Confirm this issue affects my area”

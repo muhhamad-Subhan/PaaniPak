@@ -10,7 +10,6 @@ Before changing the project, read `specs.md`, `plan.md`, and `tasks.md`. Consult
 - Build the community reporting and visibility tool described in `specs.md`; do not claim official verification, emergency response, guaranteed repair, or flood prediction.
 - Preserve the fixed report categories and the English/Urdu/Roman Urdu language requirements.
 - Treat confirmations as community signals, not proof.
-- Keep user-submitted report text and category intact when optional AI output is present.
 - Mark sample or fabricated records clearly as demo data.
 
 ## Security and data handling
@@ -19,12 +18,13 @@ Before changing the project, read `specs.md`, `plan.md`, and `tasks.md`. Consult
 - Derive reporter and confirmer identities from the authenticated Supabase session. Never trust identity fields supplied by browser forms.
 - Do not expose reporter identity in the UI.
 - Do not collect phone numbers, CNICs, or exact home addresses. Use approximate public locations.
-- Never put service-role credentials or Gemini secrets in frontend code, `VITE_` variables, or committed files.
+- Request browser geolocation only after the user activates the location button, and round the selected location before saving it.
+- Never put service-role credentials or other server secrets in frontend code, `VITE_` variables, or committed files.
 - Keep public users from changing report status or deleting reports unless a future approved specification establishes a trusted workflow.
 
 ## Implementation practices
 
-- Follow the stack and sequencing in `plan.md`; complete core report persistence, feed, map, and confirmation before optional AI polish.
+- Follow the stack and sequencing in `plan.md`; complete core report persistence, feed, map, and confirmation before polish.
 - Maintain loading, success, empty, and recoverable error states for data-backed screens.
 - Keep map and feed filters consistent and preserve the list experience if map tiles are unavailable.
 - Preserve form input after recoverable submission errors and prevent duplicate submissions while saving.

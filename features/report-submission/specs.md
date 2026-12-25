@@ -10,6 +10,7 @@ Allow a resident to create a useful water/rain issue report with an approximate 
 - Validate inline, show character count, prevent duplicate submit while saving, and preserve entered data on recoverable errors.
 - Persist to Supabase with reporter identity from the anonymous session. New public reports start `open`.
 - Ask for an approximate public location; do not request household address or personal identifiers.
+- Let the user explicitly request their current browser location with a form button. Never request it on page load; round the result to an approximate public pin and allow adjustment on the map.
 
 ## Acceptance
 Valid report saves and is discoverable; invalid fields are identified; network failure permits retry without data loss.

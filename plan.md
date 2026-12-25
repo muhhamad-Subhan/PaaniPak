@@ -13,6 +13,5 @@ Implementation plans are split by feature. Each feature plan is in its folder be
 7. Report filters
 8. Responsive accessibility and polish
 9. Multilingual interface
-10. Optional AI assistance
 
 This order gets persistence and the core community workflow working before optional enhancements. See each feature's `plan.md` for its implementation approach and dependencies. Deployment and end-to-end verification remain covered by `12-Hour-Execution-Plan.md` and `Testing-Plan.md`.

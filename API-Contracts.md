@@ -62,37 +62,7 @@ Rules:
 ### `getConfirmationCount(reportId)`
 Returns the number of confirmation rows for the report.
 
-## 3. AI function contract (optional)
-
-### Request
-```json
-{
-  "reportId": "uuid"
-}
-```
-
-The server-side function should load the saved report itself, rather than trusting a browser-supplied description as authoritative.
-
-### Successful response
-```json
-{
-  "available": true,
-  "summary": "A short neutral summary of the reported issue.",
-  "suggestedCategory": "pipeline_leak"
-}
-```
-
-### Failure response
-```json
-{
-  "available": false,
-  "message": "AI analysis is currently unavailable."
-}
-```
-
-The AI function must validate the category against the fixed allowlist. It must not change the user's original category or description automatically.
-
-## 4. Error handling
+## 3. Error handling
 
 Expected user-facing cases:
 - Session initialization failed.
@@ -101,6 +71,5 @@ Expected user-facing cases:
 - Report save failed.
 - Report already confirmed by this user.
 - Map tile service unavailable.
-- AI analysis unavailable.
 
 Never show raw API keys, SQL details, or full server stack traces to the user.

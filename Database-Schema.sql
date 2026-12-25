@@ -22,16 +22,6 @@ create table public.reports (
   longitude double precision not null check (longitude between 66.8 and 67.4),
   severity text not null default 'medium' check (severity in ('low', 'medium', 'high')),
   status text not null default 'open' check (status in ('open', 'investigating', 'resolved')),
-  ai_summary text,
-  ai_suggested_category text check (
-    ai_suggested_category is null or ai_suggested_category in (
-      'water_shortage',
-      'pipeline_leak',
-      'urban_flooding',
-      'water_accessibility',
-      'other'
-    )
-  ),
   created_at timestamptz not null default now()
 );
 
